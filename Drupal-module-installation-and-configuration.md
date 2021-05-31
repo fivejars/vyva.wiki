@@ -40,4 +40,8 @@ Install like any other Drupal module:
 4. verify that the module is installed:
     1. there is Admin menu > Virtual Y > Virtual YMCA settings > Video Automation menu item
     2. it navigates to the form for the Video Automation Configuration
-5. configure the module according to the 
+
+# Configuration
+
+
+

@@ -1,11 +1,5 @@
 ## Installation
 
-## Record installation:
-apt remove unattended-upgrades -y
-apt-get install asciinema -y
-asciinema auth
-asciinema rec
-
 ### Prerequisites 
 
 1. An Ubuntu 20.04 (LTS) server with root access
@@ -119,3 +113,17 @@ Click on the "Launch Agent" button.
 14. The log of the agent launch will start appearing. You should get "Agent successfully connected and online" if everything is alright.
 
 ![Agent Connected](https://github.com/fivejars/vyva/raw/documentation/img/13-node-successfully-connected.png)
+
+15. Edit the Agent
+
+
+## Installation recording:
+
+The recording was made with the `asciinema`
+
+```shell
+apt remove unattended-upgrades -y
+apt-get install asciinema -y
+asciinema auth
+asciinema rec
+```

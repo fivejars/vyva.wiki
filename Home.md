@@ -2,7 +2,7 @@
 
 Virtual Y Video Automation (`VYVA`) is a tool to simplify converting your Virtual Y Live Stream recordings into Virtual Y On-demand videos.
 
-`VYVA` consists of 2 components - a Drupal module and a standalone application (conversion tool).
+`VYVA` consists of 2 components - a [Drupal module](https://github.com/fivejars/openy_vyva) and a [standalone application](https://github.com/fivejars/vyva) (conversion tool).
 
 The Drupal module takes care of providing a user-friendly for:
 - looking up live stream recording (binding Vimeo videos with Live stream instances)
@@ -24,8 +24,13 @@ The conversion tool does the heavy lifting on:
 
 The conversion tool is based on Linux, Nginx, Jenkins, Puppeteer and uses Let's Encrypt to set up SSL certificates.
 
+## Getting Started
 
+Provision your server - https://github.com/fivejars/vyva/wiki/Server-provisioning
 
+Install the Drupal module - https://github.com/fivejars/vyva/wiki/Drupal-module-installation-and-configuration
+
+Configure Vimeo - https://github.com/fivejars/vyva/wiki/Vimeo-configuration
 
 ## Limitations
 

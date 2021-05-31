@@ -1,5 +1,7 @@
 # Installation
 
+Drupal module is hosted at Github - https://github.com/fivejars/openy_vyva
+
 ## Prerequisites
 
 You should have Open Y Virtual Y modules installed. See https://github.com/ymcatwincities/openy_gated_content.

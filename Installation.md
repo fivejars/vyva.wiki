@@ -15,14 +15,11 @@ asciinema rec
 
 Login to your server as root and execute the following commands line-by-line.
 
-https://asciinema.org/a/KWu3Gq3j2982Z2oLVFwzYwmFS
+[![asciicast](https://asciinema.org/a/KWu3Gq3j2982Z2oLVFwzYwmFS.svg)](https://asciinema.org/a/KWu3Gq3j2982Z2oLVFwzYwmFS)
 
-
-bash <(wget -qO- https://raw.githubusercontent.com/fivejars/vyva/master/provision.sh)
-
-1. This will create a new user `vyva` and the SSH key:
+1. Get the provisioning script and execute it:
 ```shell
-# Get the provisioning script and execute it.
+# This will create a new user `vyva` and the SSH key if run as root.
 bash <(wget -qO- https://raw.githubusercontent.com/fivejars/vyva/master/provision.sh)
 ```
 The user will be used to run all further commands.

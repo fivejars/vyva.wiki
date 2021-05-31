@@ -108,11 +108,14 @@ Select and copy the contents and past it to the key field in the form.
 Hit 'Save'.
 
 12. On the dashboard, click on the "Worker" link in the list of exectors in the sidebar.
+
 ![Dashboard](https://github.com/fivejars/vyva/raw/documentation/img/11-view-to-node.png)
 
 13. You are taken to the Agent Worker page. Which is offline yet.
 Click on the "Launch Agent" button.
+
 ![Launch Agent](https://github.com/fivejars/vyva/raw/documentation/img/12-launch-node.png)
 
 14. The log of the agent launch will start appearing. You should get "Agent successfully connected and online" if everything is alright.
+
 ![Agent Connected](https://github.com/fivejars/vyva/raw/documentation/img/13-node-successfully-connected.png)

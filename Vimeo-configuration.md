@@ -1,5 +1,3 @@
-# Vimeo configuration
-
 1. Go to https://developer.vimeo.com/apps and sign in with your main Vimeo user account.
 2. In the top right corner click on the "+ Create an app" button
 3. Input the application name and the description (e.g., "Video Automation")

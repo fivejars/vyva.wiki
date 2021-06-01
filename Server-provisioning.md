@@ -105,7 +105,7 @@ Hit 'Save'.
 
 ![Dashboard](https://github.com/fivejars/vyva/raw/documentation/img/11-view-to-node.png)
 
-13. You are taken to the Agent Worker page. Which is offline yet.
+13. You are taken to the Agent Worker page. The agent is offline yet.
 Click on the "Launch Agent" button.
 
 ![Launch Agent](https://github.com/fivejars/vyva/raw/documentation/img/12-launch-node.png)

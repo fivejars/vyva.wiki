@@ -36,14 +36,58 @@ Now install it with `composer require fivejars/vyva`.
 ## Installation within Drupal
 
 Install like any other Drupal module:
-1. login as an administrator
-2. go to Admin Menu > Extend  	
-3. find the "Virtual Y Video Automation", tick the checkbox next to it, click on the "Install" button.
-4. verify that the module is installed:
-    1. there is Admin menu > Virtual Y > Virtual YMCA settings > Video Automation menu item
-    2. it navigates to the form for the Video Automation Configuration
+1. Login as an administrator.
+2. Go to _Admin Menu_ > _Extend_.
+3. Find the "Virtual Y Video Automation", tick the checkbox next to it, click on the "Install" button.
+4. Verify that the module is installed:
+    1. there is _Admin menu_ > _Virtual Y_ > _Virtual YMCA settings_ > _Video Automation_ menu item;
+    2. it navigates to the _Video Automation settings form_.
 
 # Configuration
 
 
+
+## Pre- and post-rolls
+
+The first 2 fields of the _Video Automation settings form_ are `Pre-roll video` and `Post-roll video`.
+
+The fields should contain positive integers referencing Vimeo-hosted videos by their ID, e.g. if the video is accessible at https://vimeo.com/143013949 then `143013949` is supposed to be put in the field.
+
+The pre-roll video will be prepended and the post-roll will be appended to all processed videos. At the moment there is only one set of pre- and post-roll videos.
+
+The videos must be uploaded to your Vimeo account for the system to be able to download them.
+
+## Notification settings
+
+When a video processing completes, the module creates a Virtual Y Video node and sends an email. 
+
+You can specify recipients in the `Emails` field. Separate emails by comma.
+
+The `Email template` allows you to control the contents of the email.
+
+## Establishing secure communication with the conversion tool
+
+`AUTHENTICATION SETTINGS` and `WEBHOOK AUTHENTICATION` are covered in https://github.com/fivejars/vyva/wiki/Configure-secure-communication.
+
+## Vimeo settings
+
+VIMEO SETTINGS are covered in https://github.com/fivejars/vyva/wiki/Vimeo-configuration
+
+## AUTO-GENERATED THUMBNAIL SETTINGS
+
+The auto-generated thumbnails allow you to generate the thumbnails out of HTML. The module provides a special page that takes some attributes in query parameters and outputs them in the page content which is crafted from a special template. The conversion tool is supplied with software that allows taking screenshots of such an HTML page.
+
+These configuration sections allow you to alter the look and feel of that page and configure how to access the screenshot service.
+
+### CACHET
+
+You must specify the paths relative to root to 3 variations of the Cachet font. You must link the WOFF files.
+
+### SCREENSHOTS
+
+The `Screenshot Service URL` field should be filled with the link `https://%CONVERSION_TOOL_DOMAIN%/shot`, where `%CONVERSION_TOOL_DOMAIN%` is the domain name for the conversion tool.
+
+### CREDENTIALS
+
+If your website is protected by HTTP Basic Authentication the Screenshot service won't able to open the auto-generated thumbnails page. This section lets you specify the username and password for the Screenshot service to pass the authentication.
 

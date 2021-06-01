@@ -4,7 +4,7 @@ Virtual Y Video Automation (`VYVA`) is a tool to simplify converting your Virtua
 
 `VYVA` consists of 2 components - a [Drupal module](https://github.com/fivejars/openy_vyva) and a [standalone application](https://github.com/fivejars/vyva) (conversion tool).
 
-The Drupal module takes care of providing a user-friendly for:
+The Drupal module takes care of providing user-friendly ways of:
 - looking up live stream recording (binding Vimeo videos with Live stream instances)
 - configuring conversion (trimming videos, setting pre-/post-rolls, selecting thumbnails)
 - generating thumbnails

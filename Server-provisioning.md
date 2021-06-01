@@ -115,14 +115,4 @@ Click on the "Launch Agent" button.
 ![Agent Connected](https://github.com/fivejars/vyva/raw/documentation/img/13-node-successfully-connected.png)
 
 
-
-## Installation recording:
-
-The recording was made with the `asciinema`
-
-```shell
-apt remove unattended-upgrades -y
-apt-get install asciinema -y
-asciinema auth
-asciinema rec
-```
+Once you finished this basic Jenkins configuration proceed to https://github.com/fivejars/vyva/wiki/Drupal-module-installation-and-configuration

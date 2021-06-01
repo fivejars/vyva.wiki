@@ -15,7 +15,7 @@
 5. Under "Personal Access Tokens" you should see a new token authenticated to "_your account name_".
 
 ## Vimeo CLI
-6. Configure Vimeo CLI tool, edit `/home/vyva/vimeo-cli/config.xml`:
+6. Log into your conversion tool server, edit `/home/vyva/vimeo-cli/config.xml`:
    1. copy `Client Identifier` to `vimeo.client_id`
    2. copy `Client Secret` to `vimeo.client_secret`
    3. copy `Token Number` to `vimeo.access_token`

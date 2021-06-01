@@ -8,9 +8,8 @@ The Drupal module takes care of providing user-friendly ways of:
 - looking up live stream recording (binding Vimeo videos with Live stream instances)
 - configuring conversion (trimming videos, setting pre-/post-rolls, selecting thumbnails)
 - generating thumbnails
-- displaying conversion progress
 - generating Virtual Y Video nodes
-- sending email notifications about status changes
+- monitoring conversion progress
 
 The conversion tool does the heavy lifting on:
 - organizing conversion queue

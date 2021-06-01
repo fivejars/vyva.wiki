@@ -114,7 +114,6 @@ Click on the "Launch Agent" button.
 
 ![Agent Connected](https://github.com/fivejars/vyva/raw/documentation/img/13-node-successfully-connected.png)
 
-15. Edit the Agent
 
 
 ## Installation recording:

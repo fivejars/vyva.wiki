@@ -114,5 +114,8 @@ Click on the "Launch Agent" button.
 
 ![Agent Connected](https://github.com/fivejars/vyva/raw/documentation/img/13-node-successfully-connected.png)
 
+---
+
+At this point, your conversion tool server is almost ready to receive commands from Virtual Y websites.
 
 Once you finished this basic Jenkins configuration proceed to https://github.com/fivejars/vyva/wiki/Drupal-module-installation-and-configuration

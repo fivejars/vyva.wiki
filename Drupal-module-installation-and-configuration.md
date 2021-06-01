@@ -73,21 +73,21 @@ The `Email template` allows you to control the contents of the email.
 
 VIMEO SETTINGS are covered in https://github.com/fivejars/vyva/wiki/Vimeo-configuration
 
-## AUTO-GENERATED THUMBNAIL SETTINGS
+## Auto-generated Thumbnail settings
 
 The auto-generated thumbnails allow you to generate the thumbnails out of HTML. The module provides a special page that takes some attributes in query parameters and outputs them in the page content which is crafted from a special template. The conversion tool is supplied with software that allows taking screenshots of such an HTML page.
 
 These configuration sections allow you to alter the look and feel of that page and configure how to access the screenshot service.
 
-### CACHET
+### Cachet
 
 You must specify the paths relative to root to 3 variations of the Cachet font. You must link the WOFF files.
 
-### SCREENSHOTS
+### Screenshots
 
 The `Screenshot Service URL` field should be filled with the link `https://%CONVERSION_TOOL_DOMAIN%/shot`, where `%CONVERSION_TOOL_DOMAIN%` is the domain name for the conversion tool.
 
-### CREDENTIALS
+#### Credentials
 
 If your website is protected by HTTP Basic Authentication the Screenshot service won't able to open the auto-generated thumbnails page. This section lets you specify the username and password for the Screenshot service to pass the authentication.
 
